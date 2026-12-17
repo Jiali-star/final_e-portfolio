@@ -1,0 +1,691 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Jiali Chen — full-stack developer who loves building friendly, delightful web products.">
+    <title>Jiali.Chen · Home</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Caveat:wght@500;700&family=Nunito:wght@400;600;700;800&family=Playfair+Display:ital,wght@0,600;0,700;0,800;1,600&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <!-- ===== Navigation ===== -->
+    <header class="header">
+        <nav class="nav container" aria-label="Main navigation">
+            <a href="index.html" class="logo">Jiali<span>.</span>Chen</a>
+
+            <ul class="nav-links" id="nav-links">
+                <li><a href="index.html" class="nav-link is-active">Home</a></li>
+                <li><a href="resume.html" class="nav-link">Resume</a></li>
+                <li><a href="projects.html" class="nav-link">Projects</a></li>
+                <li><a href="reflective-report.html" class="nav-link">Reflective report</a></li>
+                <li><a href="contact.html" class="nav-link">Contact Me</a></li>
+            </ul>
+
+            <button class="menu-toggle" id="menu-toggle" aria-label="Open menu" aria-expanded="false" aria-controls="nav-links">
+                <span></span>
+                <span></span>
+                <span></span>
+            </button>
+        </nav>
+    </header>
+
+    <main>
+        <!-- ===== Hero: headshot + name + friendly intro ===== -->
+        <section class="hero">
+            <div class="container hero-grid">
+                <div class="hero-text">
+                    <p class="hero-greeting reveal">Hello there, I'm</p>
+                    <h1 class="hero-title reveal reveal-delay-1">Jiali Chen</h1>
+                    <p class="hero-tagline reveal reveal-delay-1">Student &amp; lifelong curious person based in Suzhou</p>
+                    <p class="hero-desc reveal reveal-delay-2">
+                        Hi! I'm 23 years old, an INFP who grew up in Suzhou,
+                        China. I love capturing life's little moments through
+                        photography and exploring parallel worlds through novels.
+                        I'm passionate about fashion, online shopping, and
+                        travelling to experience different cultures and local
+                        traditions. K-pop is also a big part of my life, bringing
+                        me endless joy and inspiration. I believe every little
+                        experience makes life more interesting.
+                    </p>
+                    <div class="hero-cta reveal reveal-delay-3">
+                        <a href="projects.html" class="btn btn-primary">See my work</a>
+                        <a href="contact.html" class="btn btn-outline">Say hello</a>
+                    </div>
+                </div>
+
+                <div class="hero-visual reveal reveal-delay-2">
+                    <span class="hero-blob" aria-hidden="true"></span>
+                    <div class="headshot-ring">
+                        <img
+                            src="IMG_0612.PNG"
+                            alt="A photo of Jiali Chen">
+                    </div>
+
+                    <div class="hero-bubbles" aria-hidden="true">
+                        <!-- personal info, loosely clustered upper-left -->
+                        <span class="hero-key hero-key--1">23 Years Old</span>
+                        <span class="hero-key hero-key--2">Suzhou</span>
+                        <span class="hero-key hero-key--3">INFP</span>
+                        <!-- hobbies, loosely clustered right and below -->
+                        <span class="hero-key hero-key--6">Travel</span>
+                        <span class="hero-key hero-key--9">Reading</span>
+                        <span class="hero-key hero-key--8">K-pop</span>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- ===== Short friendly introduction ===== -->
+        <section class="section" style="padding-top: 0;">
+            <div class="container">
+                <div class="intro-card reveal">
+                    <div class="intro-mark" aria-hidden="true">
+                        <svg viewBox="0 0 24 24" fill="none" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                            <path d="M20.84 4.61a5.5 5.5 0 0 0-7.78 0L12 5.67l-1.06-1.06a5.5 5.5 0 0 0-7.78 7.78l1.06 1.06L12 21.23l7.78-7.78 1.06-1.06a5.5 5.5 0 0 0 0-7.78z"/>
+                        </svg>
+                    </div>
+                    <div>
+                        <p>
+                            Hi! I'm a 23-year-old who grew up in Suzhou, a city
+                            known for its poetic gardens, gentle canals, and rich
+                            cultural heritage.
+                        </p>
+                        <p>
+                            As an INFP, I'm naturally curious, sensitive to little
+                            details, and always interested in exploring the world
+                            from different perspectives.
+                        </p>
+                        <p>
+                            I love photography, capturing fleeting moments and
+                            finding beauty in everyday life. I'm also an avid
+                            reader of novels. To me, every fictional world feels
+                            like a parallel universe, offering a chance to
+                            experience different lives, emotions, and possibilities.
+                        </p>
+                        <p>
+                            Beyond that, I enjoy exploring fashion and styling,
+                            discovering new pieces through online shopping, and
+                            travelling to experience different cultures and local
+                            traditions. Music is another important part of my life,
+                            especially K-pop, which brings me endless inspiration
+                            and energy.
+                        </p>
+                        <p>
+                            I believe that life is made up of countless little
+                            experiences, and each one helps me understand the world
+                            and myself a little better.
+                        </p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- ===== My interests ===== -->
+        <section class="section section--tint">
+            <div class="container">
+                <div class="section-head">
+                    <span class="eyebrow reveal">Off the clock</span>
+                    <h2 class="section-title reveal">My interests</h2>
+                    <p class="section-intro reveal">A few of the little joys that keep me inspired and energized.</p>
+                </div>
+
+                <div class="likes-grid">
+                    <article class="like-card reveal">
+                        <div class="like-icon" aria-hidden="true">
+                            <svg viewBox="0 0 24 24" fill="none" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                                <path d="M23 19a2 2 0 0 1-2 2H3a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h4l2-3h6l2 3h4a2 2 0 0 1 2 2z"/>
+                                <circle cx="12" cy="13" r="4"/>
+                            </svg>
+                        </div>
+                        <h3>Photography</h3>
+                        <p>Capturing fleeting moments and finding beauty in everyday life — my camera comes along everywhere.</p>
+                    </article>
+
+                    <article class="like-card reveal reveal-delay-1">
+                        <div class="like-icon" aria-hidden="true">
+                            <svg viewBox="0 0 24 24" fill="none" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                                <path d="M4 19.5A2.5 2.5 0 0 1 6.5 17H20"/>
+                                <path d="M6.5 2H20v20H6.5A2.5 2.5 0 0 1 4 19.5v-15A2.5 2.5 0 0 1 6.5 2z"/>
+                            </svg>
+                        </div>
+                        <h3>Reading</h3>
+                        <p>An avid reader of novels — every fictional world feels like a parallel universe full of new lives and emotions.</p>
+                    </article>
+
+                    <article class="like-card reveal reveal-delay-2">
+                        <div class="like-icon" aria-hidden="true">
+                            <svg viewBox="0 0 24 24" fill="none" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                                <path d="M6 2 3 6v14a2 2 0 0 0 2 2h14a2 2 0 0 0 2-2V6l-3-4z"/>
+                                <line x1="3" y1="6" x2="21" y2="6"/>
+                                <path d="M16 10a4 4 0 0 1-8 0"/>
+                            </svg>
+                        </div>
+                        <h3>Fashion &amp; Shopping</h3>
+                        <p>Exploring fashion and styling, and discovering new pieces through online shopping — unboxing is my happy place.</p>
+                    </article>
+
+                    <article class="like-card reveal reveal-delay-3">
+                        <div class="like-icon" aria-hidden="true">
+                            <svg viewBox="0 0 24 24" fill="none" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                                <circle cx="12" cy="12" r="10"/>
+                                <polygon points="16.24 7.76 14.12 14.12 7.76 16.24 9.88 9.88 16.24 7.76"/>
+                            </svg>
+                        </div>
+                        <h3>Travelling</h3>
+                        <p>Travelling to experience different cultures and local traditions — every trip teaches me something new.</p>
+                    </article>
+                </div>
+            </div>
+        </section>
+
+        <!-- ===== My K-pop Universe ===== -->
+        <section class="section">
+            <div class="container">
+                <div class="section-head">
+                    <span class="eyebrow reveal">On repeat</span>
+                    <h2 class="section-title reveal">My K-pop Universe</h2>
+                    <p class="section-intro reveal">Seven groups I keep coming back to — flip through the photo cards.</p>
+                </div>
+
+                <div class="fanbook reveal" id="fanbook">
+                    <div class="fanbook-main" id="fanbook-main">
+                        <div class="fanbook-deck">
+                            <div class="kdeck" id="kpop-deck" role="group" aria-roledescription="photo card stack" aria-label="Photo cards — drag left or right"></div>
+                            <p class="kdeck-tip">Drag a card away, or use the arrows.</p>
+                            <div class="kdeck-controls">
+                                <button type="button" class="kdeck-btn" id="kcard-prev" aria-label="Previous photo card">
+                                    <svg viewBox="0 0 24 24" fill="none" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round">
+                                        <path d="M15 18l-6-6 6-6"/>
+                                    </svg>
+                                </button>
+                                <span class="kdeck-dots" id="kcard-dots" aria-hidden="true"></span>
+                                <button type="button" class="kdeck-btn" id="kcard-next" aria-label="Next photo card">
+                                    <svg viewBox="0 0 24 24" fill="none" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round">
+                                        <path d="M9 6l6 6-6 6"/>
+                                    </svg>
+                                </button>
+                            </div>
+                        </div>
+
+                        <aside class="fanbook-profile" id="kpop-profile"></aside>
+                    </div>
+
+                    <div class="fanbook-nav">
+                        <button type="button" class="fanbook-btn" id="kpop-prev">
+                            <svg viewBox="0 0 24 24" fill="none" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round">
+                                <path d="M15 18l-6-6 6-6"/>
+                            </svg>
+                            Previous group
+                        </button>
+                        <p class="fanbook-progress" aria-live="polite"><span id="kpop-num">01</span> <span class="fanbook-of">/ 07</span></p>
+                        <button type="button" class="fanbook-btn" id="kpop-next">
+                            Next group
+                            <svg viewBox="0 0 24 24" fill="none" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round">
+                                <path d="M9 6l6 6-6 6"/>
+                            </svg>
+                        </button>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- ===== My Travel Diary — interactive flipbook ===== -->
+        <section class="section section--tint diary-section" id="travel-diary">
+            <div class="container">
+                <div class="section-head">
+                    <span class="eyebrow reveal">Places &amp; moments</span>
+                    <h2 class="section-title reveal">My Travel Diary</h2>
+                    <p class="section-intro reveal">A collection of places, moments &amp; memories — flip through my journeys from 2023 to 2026.</p>
+                </div>
+
+                <div class="diary reveal" id="diary">
+                    <div class="diary-stage" id="diary-stage">
+                        <div class="diary-book" id="diary-book">
+
+                            <!-- Leaf 1 · front = cover / back = chapter 1 left -->
+                            <div class="diary-leaf">
+                                <div class="diary-face diary-face--front diary-cover" id="diary-cover" role="button" tabindex="0" aria-label="Open the travel diary">
+                                    <div class="diary-face-inner cover-inner">
+                                        <span class="cover-stamp cover-stamp--1" aria-hidden="true">
+                                            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round">
+                                                <path d="M3 20h18M6 20l4.5-11L15 20M12.5 12l2.5-3 3 7"/>
+                                            </svg>
+                                            <i>YUNNAN</i>
+                                        </span>
+                                        <span class="cover-stamp cover-stamp--2" aria-hidden="true">
+                                            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round">
+                                                <path d="M4 4h16M6 4v3h12V4M8 7v13M16 7v13M5 20h14"/>
+                                            </svg>
+                                            <i>JAPAN</i>
+                                        </span>
+                                        <p class="cover-eyebrow">A collection of places, moments &amp; memories</p>
+                                        <h3 class="cover-title">My Travel<br>Diary</h3>
+                                        <span class="cover-divider" aria-hidden="true">
+                                            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round">
+                                                <path d="M17.8 19.2 16 11l3.5-3.5c1.5-1.5 1.5-3 .9-3.6-.6-.6-2.1-.6-3.6.9L13.3 8.3 5 6.2c-.5-.1-1 .1-1.2.6l-.1.2c-.2.5 0 1.1.5 1.4l6.4 3.4-2.5 2.5H5.6c-.4 0-.8.2-1 .5l-.1.2c-.2.5-.1 1 .4 1.3l3.6 2.2 2.2 3.6c.3.5.8.6 1.3.4l.2-.1c.3-.2.5-.6.5-1v-2.5l2.5-2.5 3.4 6.4c.3.5.9.7 1.4.5l.2-.1c.5-.2.7-.7.6-1.2z"/>
+                                            </svg>
+                                        </span>
+                                        <p class="cover-years">2023 · 2024 · 2025 · 2026</p>
+                                        <p class="cover-owner">— Jiali Chen —</p>
+                                        <span class="cover-open" aria-hidden="true">Open the diary</span>
+                                    </div>
+                                </div>
+
+                                <!-- Chapter 01 · left page -->
+                                <div class="diary-face diary-face--back diary-page diary-page--left">
+                                    <div class="diary-face-inner">
+                                        <span class="page-no">2</span>
+                                        <span class="diary-stamp diary-stamp--yunnan" aria-hidden="true">
+                                            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round">
+                                                <path d="M3 20h18M6 20l4.5-11L15 20M12.5 12l2.5-3 3 7"/>
+                                            </svg>
+                                            <i>YUNNAN · 2023</i>
+                                        </span>
+                                        <header class="chapter-head">
+                                            <span class="chapter-label">Chapter 01</span>
+                                            <span class="chapter-year">2023</span>
+                                            <h3 class="chapter-title">Yunnan, China</h3>
+                                        </header>
+                                        <div class="diary-route" aria-label="Travel route: Lijiang to Shangri-La">
+                                            <div class="route-node">
+                                                <span class="route-pin"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"/><circle cx="12" cy="10" r="3"/></svg></span>
+                                                <strong>Lijiang</strong>
+                                                <em>Yunnan · China</em>
+                                            </div>
+                                            <span class="route-join" aria-hidden="true"></span>
+                                            <div class="route-node">
+                                                <span class="route-pin"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"/><circle cx="12" cy="10" r="3"/></svg></span>
+                                                <strong>Shangri-La</strong>
+                                                <em>Yunnan · China</em>
+                                            </div>
+                                        </div>
+                                        <p class="chapter-intro">Snow mountains, ancient towns and highland meadows — Yunnan is where this diary begins.</p>
+                                        <!-- Swap this src for your own photo -->
+                                        <button type="button" class="diary-photo polaroid polaroid--mini polaroid--tall" data-caption="Grassland, Yunnan">
+                                            <span class="tape" aria-hidden="true"></span>
+                                            <img src="images/yunnan-03.jpg" alt="Standing on a green highland meadow with mountains behind" loading="lazy" draggable="false">
+                                            <span class="polaroid-cap">Grassland days</span>
+                                        </button>
+                                    </div>
+                                </div>
+                            </div>
+
+                            <!-- Leaf 2 · front = chapter 1 right / back = chapter 2 left -->
+                            <div class="diary-leaf">
+                                <!-- Chapter 01 · right page (scrapbook) -->
+                                <div class="diary-face diary-face--front diary-page diary-page--right diary-scrap">
+                                    <div class="diary-face-inner">
+                                        <span class="page-no">3</span>
+                                        <span class="scrap-title">Yunnan moments</span>
+                                        <!-- Swap these srcs for your own photos -->
+                                        <button type="button" class="diary-photo polaroid polaroid--square scrap-1" data-caption="Local dishes around Yunnan">
+                                            <span class="tape" aria-hidden="true"></span>
+                                            <img src="images/yunnan-01.jpg" alt="A grid of local dishes, hotpots and cakes from the trip" loading="lazy" draggable="false">
+                                            <span class="polaroid-cap">Yunnan flavours</span>
+                                        </button>
+                                        <button type="button" class="diary-photo polaroid polaroid--tall scrap-2" data-caption="Shangri-La sign in Chinese and Tibetan script">
+                                            <span class="tape tape--b" aria-hidden="true"></span>
+                                            <img src="images/yunnan-02.jpg" alt="Shangri-La lettering on a red wall above a held-up Polaroid portrait" loading="lazy" draggable="false">
+                                            <span class="polaroid-cap">Shangri-La</span>
+                                        </button>
+                                        <button type="button" class="diary-photo polaroid scrap-3" data-caption="Prayer flags above a mountain gorge">
+                                            <span class="tape" aria-hidden="true"></span>
+                                            <img src="images/yunnan-04.jpg" alt="Prayer flags strung along wooden eaves above a mountain gorge" loading="lazy" draggable="false">
+                                            <span class="polaroid-cap">Prayer flags</span>
+                                        </button>
+                                        <button type="button" class="diary-photo polaroid polaroid--tall scrap-4" data-caption="Songzanlin Monastery, Shangri-La">
+                                            <span class="tape tape--b" aria-hidden="true"></span>
+                                            <img src="images/yunnan-05.jpg" alt="Golden roofs and red steps of Songzanlin Monastery in Shangri-La" loading="lazy" draggable="false">
+                                            <span class="polaroid-cap">Songzanlin</span>
+                                        </button>
+                                    </div>
+                                </div>
+
+                                <!-- Chapter 02 · left page -->
+                                <div class="diary-face diary-face--back diary-page diary-page--left">
+                                    <div class="diary-face-inner">
+                                        <span class="page-no">4</span>
+                                        <span class="diary-stamp diary-stamp--japan" aria-hidden="true">
+                                            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round">
+                                                <path d="M4 4h16M6 4v3h12V4M8 7v13M16 7v13M5 20h14"/>
+                                            </svg>
+                                            <i>JAPAN · 2024</i>
+                                        </span>
+                                        <header class="chapter-head">
+                                            <span class="chapter-label">Chapter 02</span>
+                                            <span class="chapter-year">2024</span>
+                                            <h3 class="chapter-title">Japan</h3>
+                                        </header>
+                                        <div class="diary-route diary-route--trio" aria-label="Travel route: Osaka, Kyoto, Tokyo">
+                                            <div class="route-node">
+                                                <span class="route-pin"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"/><circle cx="12" cy="10" r="3"/></svg></span>
+                                                <strong>Osaka</strong>
+                                                <em>Japan</em>
+                                            </div>
+                                            <span class="route-join" aria-hidden="true"></span>
+                                            <div class="route-node">
+                                                <span class="route-pin"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"/><circle cx="12" cy="10" r="3"/></svg></span>
+                                                <strong>Kyoto</strong>
+                                                <em>Japan</em>
+                                            </div>
+                                            <span class="route-join" aria-hidden="true"></span>
+                                            <div class="route-node">
+                                                <span class="route-pin"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"/><circle cx="12" cy="10" r="3"/></svg></span>
+                                                <strong>Tokyo</strong>
+                                                <em>Japan</em>
+                                            </div>
+                                        </div>
+                                        <p class="chapter-intro">From Osaka's neon canals to Kyoto's quiet shrines and Tokyo's endless energy — a city-hopping chapter.</p>
+                                        <!-- Swap this src for your own photo -->
+                                        <div class="japan-pair">
+                                            <button type="button" class="diary-photo polaroid scrap-l1" data-caption="Yukata in a quiet Japanese alley">
+                                                <span class="tape tape--c" aria-hidden="true"></span>
+                                                <img src="images/japan-02.jpg" alt="Wearing a light blue floral yukata in a narrow residential alley" loading="lazy" draggable="false">
+                                                <span class="polaroid-cap">Yukata days</span>
+                                            </button>
+                                            <button type="button" class="diary-photo polaroid scrap-l2" data-caption="Tokyo Tower at night">
+                                                <span class="tape" aria-hidden="true"></span>
+                                                <img src="images/japan-01.jpg" alt="Tokyo Tower lit orange between dark trees at night" loading="lazy" draggable="false">
+                                                <span class="polaroid-cap">Tokyo Tower</span>
+                                            </button>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+
+                            <!-- Leaf 3 · front = chapter 2 right / back = chapter 3 left -->
+                            <div class="diary-leaf">
+                                <!-- Chapter 02 · right page (editorial) -->
+                                <div class="diary-face diary-face--front diary-page diary-page--right diary-edit">
+                                    <div class="diary-face-inner">
+                                        <span class="page-no">5</span>
+                                        <header class="edit-head">
+                                            <span>Osaka → Kyoto → Tokyo</span>
+                                        </header>
+                                        <!-- Swap these srcs for your own photos -->
+                                        <div class="japan-scrap">
+                                            <button type="button" class="diary-photo polaroid scrap-j1" data-caption="Dotonbori, Osaka">
+                                                <span class="tape" aria-hidden="true"></span>
+                                                <img src="images/japan-04.jpg" alt="Neon billboards and the Glico running man sign above Dotonbori, Osaka" loading="lazy" draggable="false">
+                                                <span class="polaroid-cap">Dotonbori · Osaka</span>
+                                            </button>
+                                            <button type="button" class="diary-photo polaroid scrap-j2" data-caption="An izakaya evening">
+                                                <span class="tape tape--b" aria-hidden="true"></span>
+                                                <img src="images/japan-05.jpg" alt="Holding a glass of pink drink inside a cosy Japanese izakaya" loading="lazy" draggable="false">
+                                                <span class="polaroid-cap">Izakaya night</span>
+                                            </button>
+                                            <button type="button" class="diary-photo polaroid scrap-j3" data-caption="Black-sand beach on the coast">
+                                                <span class="tape tape--c" aria-hidden="true"></span>
+                                                <img src="images/japan-03.jpg" alt="Sitting on a black-sand beach beside a concrete sea wall" loading="lazy" draggable="false">
+                                                <span class="polaroid-cap">By the sea</span>
+                                            </button>
+                                            <button type="button" class="diary-photo polaroid scrap-j4" data-caption="Tokyo Tower after dark">
+                                                <span class="tape" aria-hidden="true"></span>
+                                                <img src="images/japan-06.jpg" alt="Pointing up at the illuminated Tokyo Tower at night" loading="lazy" draggable="false">
+                                                <span class="polaroid-cap">Tokyo nights</span>
+                                            </button>
+                                        </div>
+                                    </div>
+                                </div>
+
+                                <!-- Chapter 03 · left page -->
+                                <div class="diary-face diary-face--back diary-page diary-page--left">
+                                    <div class="diary-face-inner">
+                                        <span class="page-no">6</span>
+                                        <span class="diary-stamp diary-stamp--ili" aria-hidden="true">
+                                            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round">
+                                                <circle cx="12" cy="8" r="3.5"/>
+                                                <path d="M3 20c3-4 6-4 9 0s6 4 9 0"/>
+                                            </svg>
+                                            <i>ILI · 2025</i>
+                                        </span>
+                                        <header class="chapter-head">
+                                            <span class="chapter-label">Chapter 03</span>
+                                            <span class="chapter-year">2025</span>
+                                            <h3 class="chapter-title">Ili, Xinjiang</h3>
+                                        </header>
+                                        <div class="diary-route diary-route--solo" aria-label="Destination: Ili, Xinjiang">
+                                            <div class="route-node">
+                                                <span class="route-pin route-pin--big"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"/><circle cx="12" cy="10" r="3"/></svg></span>
+                                                <strong>Ili</strong>
+                                                <em>Xinjiang · China</em>
+                                            </div>
+                                        </div>
+                                        <p class="chapter-intro">Vast grasslands, lavender fields and mirror-like lakes — a chapter written by nature in Ili.</p>
+                                        <!-- Swap this src for your own photo -->
+                                        <button type="button" class="diary-photo polaroid polaroid--mini" data-caption="By the river in Ili">
+                                            <span class="tape tape--b" aria-hidden="true"></span>
+                                            <img src="images/xinjiang-04.jpg" alt="Sitting on a fallen log beside a mountain river in Ili" style="aspect-ratio: 2 / 3;" loading="lazy" draggable="false">
+                                            <span class="polaroid-cap">River stop</span>
+                                        </button>
+                                    </div>
+                                </div>
+                            </div>
+
+                            <!-- Leaf 4 · front = chapter 3 right / back = chapter 4 left -->
+                            <div class="diary-leaf">
+                                <!-- Chapter 03 · right page (immersive landscapes) -->
+                                <div class="diary-face diary-face--front diary-page diary-page--right diary-wide">
+                                    <div class="diary-face-inner">
+                                        <span class="page-no">7</span>
+                                        <!-- Swap these srcs for your own photos -->
+                                        <button type="button" class="diary-photo wide-hero" data-caption="Snow peaks above a mountain river">
+                                            <img src="images/xinjiang-05.jpg" alt="Snow-capped peaks rising beyond a braided mountain river and spruce forest" style="object-position: center 45%;" loading="lazy" draggable="false">
+                                            <span class="photo-cap">Snow peaks</span>
+                                        </button>
+                                        <div class="wide-grid">
+                                            <button type="button" class="diary-photo" data-caption="Mountain valley with yurt camps">
+                                                <img src="images/xinjiang-01.jpg" alt="Green mountain valley with a river, spruce forest and yurt camps" loading="lazy" draggable="false">
+                                                <span class="photo-cap">Valley camp</span>
+                                            </button>
+                                            <button type="button" class="diary-photo" data-caption="Meadow on the way">
+                                                <img src="images/xinjiang-02.jpg" alt="Arms raised on a wildflower meadow below forested hills" loading="lazy" draggable="false">
+                                                <span class="photo-cap">Meadow days</span>
+                                            </button>
+                                            <button type="button" class="diary-photo" data-caption="Wooden fence and pasture">
+                                                <img src="images/xinjiang-03.jpg" alt="Leaning on a wooden fence with yurts and green hills behind" loading="lazy" draggable="false">
+                                                <span class="photo-cap">Pasture fence</span>
+                                            </button>
+                                            <button type="button" class="diary-photo" data-caption="Grassland under a clear sky">
+                                                <img src="images/xinjiang-06.jpg" alt="Standing in tall grass under a deep blue sky, eyes closed" loading="lazy" draggable="false">
+                                                <span class="photo-cap">Under a blue sky</span>
+                                            </button>
+                                        </div>
+                                    </div>
+                                </div>
+
+                                <!-- Chapter 04 · left page -->
+                                <div class="diary-face diary-face--back diary-page diary-page--left">
+                                    <div class="diary-face-inner">
+                                        <span class="page-no">8</span>
+                                        <span class="diary-stamp diary-stamp--europe" aria-hidden="true">
+                                            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round">
+                                                <path d="M4 21V10l5-6 5 6v11M4 21h16M14 21v-7h6v7M9 12h.01M9 16h.01"/>
+                                            </svg>
+                                            <i>EUROPE · 2026</i>
+                                        </span>
+                                        <header class="chapter-head">
+                                            <span class="chapter-label">Chapter 04</span>
+                                            <span class="chapter-year">2026</span>
+                                            <h3 class="chapter-title">Central Europe</h3>
+                                        </header>
+                                        <div class="diary-route diary-route--trio" aria-label="Travel route: Austria, Czech Republic, Hungary">
+                                            <div class="route-node">
+                                                <span class="route-pin"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"/><circle cx="12" cy="10" r="3"/></svg></span>
+                                                <strong>Austria</strong>
+                                                <em>Central Europe</em>
+                                            </div>
+                                            <span class="route-join" aria-hidden="true"></span>
+                                            <div class="route-node">
+                                                <span class="route-pin"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"/><circle cx="12" cy="10" r="3"/></svg></span>
+                                                <strong>Czech Republic</strong>
+                                                <em>Central Europe</em>
+                                            </div>
+                                            <span class="route-join" aria-hidden="true"></span>
+                                            <div class="route-node">
+                                                <span class="route-pin"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"/><circle cx="12" cy="10" r="3"/></svg></span>
+                                                <strong>Hungary</strong>
+                                                <em>Central Europe</em>
+                                            </div>
+                                        </div>
+                                        <p class="chapter-intro">Castles, old town squares and riverfront evenings — a classic Central European route.</p>
+                                        <div class="diary-ticket" aria-hidden="true">
+                                            <span class="ticket-stub">ADMIT ONE</span>
+                                            <span class="ticket-body">
+                                                <strong>Grand Tour</strong>
+                                                <em>Austria → Czech Republic → Hungary</em>
+                                            </span>
+                                        </div>
+                                        <!-- Swap these srcs for your own photos -->
+                                        <div class="europe-pair">
+                                            <button type="button" class="diary-photo polaroid scrap-e1" data-caption="Snowy boulevard">
+                                                <span class="tape" aria-hidden="true"></span>
+                                                <img src="images/europe-04.jpg" alt="Snow-covered boulevard and bare trees seen from a car window" loading="lazy" draggable="false">
+                                                <span class="polaroid-cap">Snow day</span>
+                                            </button>
+                                            <button type="button" class="diary-photo polaroid scrap-e2" data-caption="By a winter lake">
+                                                <span class="tape tape--b" aria-hidden="true"></span>
+                                                <img src="images/europe-06.jpg" alt="Standing by a grey winter lake with snowy mountains and a village behind" loading="lazy" draggable="false">
+                                                <span class="polaroid-cap">By the lake</span>
+                                            </button>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+
+                            <!-- Leaf 5 · front = chapter 4 right / back = back cover -->
+                            <div class="diary-leaf">
+                                <!-- Chapter 04 · right page (travel magazine) -->
+                                <div class="diary-face diary-face--front diary-page diary-page--right diary-mag">
+                                    <div class="diary-face-inner">
+                                        <span class="page-no">9</span>
+                                        <header class="mag-head">
+                                            <span>Postcards from Central Europe</span>
+                                        </header>
+                                        <!-- Swap these srcs for your own photos -->
+                                        <div class="mag-grid">
+                                            <button type="button" class="diary-photo" data-caption="Old-town street at night">
+                                                <img src="images/europe-01.jpg" alt="Cobbled Prague street at night with a red van under glowing lamps" loading="lazy" draggable="false">
+                                                <span class="photo-cap">Old-town night</span>
+                                            </button>
+                                            <button type="button" class="diary-photo" data-caption="Viewpoint in the snow">
+                                                <img src="images/europe-02.jpg" alt="Purple knit sweater on a wooden walkway with snow and a city view" loading="lazy" draggable="false">
+                                                <span class="photo-cap">Winter walk</span>
+                                            </button>
+                                            <button type="button" class="diary-photo" data-caption="Rooftops of Prague">
+                                                <img src="images/europe-03.jpg" alt="Prague rooftops with the TV tower on the horizon under a grey sky" loading="lazy" draggable="false">
+                                                <span class="photo-cap">Prague skyline</span>
+                                            </button>
+                                            <button type="button" class="diary-photo" data-caption="Christmas market at dusk">
+                                                <img src="images/europe-05.jpg" alt="Christmas market with a lit tree and yellow road trains in front of a palace" loading="lazy" draggable="false">
+                                                <span class="photo-cap">Christmas market</span>
+                                            </button>
+                                            <button type="button" class="diary-photo" data-caption="Tour boat under a stone bridge">
+                                                <img src="images/europe-07.jpg" alt="Blue and cream tour boat passing beneath a stone bridge arch" loading="lazy" draggable="false">
+                                                <span class="photo-cap">Under the bridge</span>
+                                            </button>
+                                            <button type="button" class="diary-photo" data-caption="Christmas lights on the shopping street">
+                                                <img src="images/europe-08.jpg" alt="White hooded coat on a shopping street hung with Christmas lights at dusk" loading="lazy" draggable="false">
+                                                <span class="photo-cap">Winter lights</span>
+                                            </button>
+                                        </div>
+                                    </div>
+                                </div>
+
+                                <!-- Back cover -->
+                                <div class="diary-face diary-face--back diary-cover-back">
+                                    <div class="diary-face-inner cover-inner">
+                                        <p class="back-title">The end —<br>for now.</p>
+                                        <p class="back-sub">More journeys to come.</p>
+                                        <button type="button" class="back-close" id="diary-close">Close the diary</button>
+                                        <span class="cover-stamp cover-stamp--3" aria-hidden="true">
+                                            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round">
+                                                <circle cx="12" cy="8" r="3.5"/>
+                                                <path d="M3 20c3-4 6-4 9 0s6 4 9 0"/>
+                                            </svg>
+                                            <i>ILI</i>
+                                        </span>
+                                        <span class="cover-stamp cover-stamp--4" aria-hidden="true">
+                                            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round">
+                                                <path d="M4 21V10l5-6 5 6v11M4 21h16M14 21v-7h6v7M9 12h.01M9 16h.01"/>
+                                            </svg>
+                                            <i>EUROPE</i>
+                                        </span>
+                                    </div>
+                                </div>
+                            </div>
+
+                        </div>
+                    </div>
+
+                    <button type="button" class="diary-arrow diary-arrow--prev" data-diary-prev aria-label="Previous page">
+                        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><path d="M15 18l-6-6 6-6"/></svg>
+                    </button>
+                    <button type="button" class="diary-arrow diary-arrow--next" data-diary-next aria-label="Next page">
+                        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><path d="M9 6l6 6-6 6"/></svg>
+                    </button>
+
+                    <div class="diary-controls">
+                        <button type="button" class="diary-ctrl" data-diary-prev>← Prev</button>
+                        <p class="diary-status" id="diary-status" aria-live="polite">Cover</p>
+                        <button type="button" class="diary-ctrl" data-diary-next>Next →</button>
+                        <button type="button" class="diary-ctrl diary-ctrl--cover" id="diary-btn-cover">Back to cover</button>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Lightbox photo viewer -->
+            <div class="diary-lightbox" id="diary-lightbox" role="dialog" aria-modal="true" aria-label="Photo viewer" hidden>
+                <button type="button" class="diary-lightbox-close" id="diary-lightbox-close" aria-label="Close photo viewer">
+                    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><path d="M18 6 6 18M6 6l12 12"/></svg>
+                </button>
+                <figure class="diary-lightbox-figure">
+                    <img id="diary-lightbox-img" src="" alt="">
+                    <figcaption id="diary-lightbox-cap"></figcaption>
+                </figure>
+            </div>
+        </section>
+
+    </main>
+
+    <!-- ===== Footer with fun fact ===== -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-funfact reveal">
+                <span class="spark" aria-hidden="true">
+                    <svg viewBox="0 0 24 24" fill="none" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                        <path d="M12 2l2.4 7.4H22l-6.2 4.5 2.4 7.4L12 16.8 5.8 21.3l2.4-7.4L2 9.4h7.6z"/>
+                    </svg>
+                </span>
+                <p>Fun fact: I've visited 12 national parks so far — and I'm quietly plotting the next dozen.</p>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; <span id="year"></span> Jiali Chen · Made with warmth and too much coffee.</p>
+                <div class="footer-socials">
+                    <a href="contact.html" aria-label="Email me">
+                        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                            <rect x="2" y="4" width="20" height="16" rx="2"/>
+                            <path d="m22 7-10 6L2 7"/>
+                        </svg>
+                    </a>
+                    <a href="https://github.com/" target="_blank" rel="noopener" aria-label="GitHub">
+                        <svg viewBox="0 0 24 24" fill="currentColor">
+                            <path d="M12 .5C5.65.5.5 5.65.5 12c0 5.08 3.29 9.39 7.86 10.91.58.11.79-.25.79-.55v-2.16c-3.2.7-3.88-1.37-3.88-1.37-.53-1.33-1.28-1.69-1.28-1.69-1.05-.72.08-.7.08-.7 1.16.08 1.77 1.19 1.77 1.19 1.03 1.77 2.7 1.26 3.36.96.1-.75.4-1.26.73-1.55-2.55-.29-5.24-1.28-5.24-5.68 0-1.26.45-2.28 1.19-3.09-.12-.29-.52-1.46.11-3.05 0 0 .97-.31 3.18 1.18a11.1 11.1 0 0 1 5.8 0c2.2-1.49 3.17-1.18 3.17-1.18.63 1.59.23 2.76.11 3.05.74.81 1.19 1.83 1.19 3.09 0 4.41-2.69 5.38-5.26 5.67.41.36.78 1.06.78 2.14v3.17c0 .31.21.67.8.55A11.51 11.51 0 0 0 23.5 12C23.5 5.65 18.35.5 12 .5z"/>
+                        </svg>
+                    </a>
+                    <a href="https://www.linkedin.com/" target="_blank" rel="noopener" aria-label="LinkedIn">
+                        <svg viewBox="0 0 24 24" fill="currentColor">
+                            <path d="M20.45 20.45h-3.56v-5.57c0-1.33-.02-3.04-1.85-3.04-1.85 0-2.14 1.45-2.14 2.94v5.67H9.34V9h3.42v1.56h.05c.48-.9 1.64-1.85 3.37-1.85 3.6 0 4.27 2.37 4.27 5.46v6.28zM5.34 7.43a2.07 2.07 0 1 1 0-4.14 2.07 2.07 0 0 1 0 4.14zM7.12 20.45H3.56V9h3.56v11.45zM22.22 0H1.77C.8 0 0 .78 0 1.74v20.52C0 23.22.8 24 1.77 24h20.45c.98 0 1.78-.78 1.78-1.74V1.74C24 .78 23.2 0 22.22 0z"/>
+                        </svg>
+                    </a>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <script src="main.js"></script>
+</body>
+</html>
